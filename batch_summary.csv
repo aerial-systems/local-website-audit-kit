@@ -1,0 +1,3 @@
+rank,name,score,quick_wins,report,source,offer_type,error
+1,Problem Sample,5,9,/Users/kakpokak/konstantin-hermes/artifacts/local-website-audit-kit/batch_reports/problem-sample-audit.md,sample_bad_homepage.html,Mini-redesign audit pitch: many fixable issues; package as a fixed-price homepage trust/CTA cleanup.,
+2,Healthy Sample,100,0,/Users/kakpokak/konstantin-hermes/artifacts/local-website-audit-kit/batch_reports/healthy-sample-audit.md,sample_good_homepage.html,"Maintenance/monitoring pitch: site is healthy; offer monthly checks, analytics hygiene, and conversion experiments.",
